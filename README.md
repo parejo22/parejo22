@@ -61,7 +61,7 @@ Me interesa especialmente construir aplicaciones útiles y bien estructuradas, y
 
 - **Creación de Videojuegos (2ª edición)** — MOOC de la Universidad de Granada (Abierta UGR) · octubre 2025 · 3 ECTS
 - **Mobile learning** — claves para la aplicación de los dispositivos móviles en el aula. 5ª Edición" · octubre 2026 · 3 ECTS
-- **B2** — [Cambridge English] · [Mes Año]
+- **B2** — [Cambridge English] · [2021]
 
 ---
 
