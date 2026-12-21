@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Título estilo terminal en verde -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Ingenier%C3%ADa%20Inform%C3%A1tica%20%40%20UGR&fontSize=34&fontAlignY=38&desc=Sistemas%20de%20Informaci%C3%B3n&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Ingenier%C3%ADa+Inform%C3%A1tica+%40+UGR;Sistemas+de+Informaci%C3%B3n+%7C+Bases+de+Datos" alt="Typing SVG" />
   <br>
 
   <!-- Botones de contacto -->
