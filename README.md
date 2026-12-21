@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Título estilo terminal en verde -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Ingenier%C3%ADa+Inform%C3%A1tica+%40+TU_UNI;Tu+Rol+%7C+Tu+Especialidad" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Ingenier%C3%ADa+Inform%C3%A1tica+%40+UGR;Sistemas+de+Informaci%C3%B3n" alt="Typing SVG" />
   <br>
 
   <!-- Botones de contacto -->
