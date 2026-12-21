@@ -1,15 +1,13 @@
 <div align="center">
-  <!-- Título estilo terminal en verde -->
+  <!-- Título animado -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=A78BFA&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Ingenier%C3%ADa+Inform%C3%A1tica+%40+UGR;Sistemas+de+Informaci%C3%B3n" alt="Typing SVG" />
-</div>
   <br>
 
   <!-- Botones de contacto -->
-  <a href="mailto:tu-alberto.parejo1@gmail.com">
+  <a href="mailto:alberto.parejo1@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </div>
-
 ---
 
 ## 👨‍💻 Sobre mí
