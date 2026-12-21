@@ -1,6 +1,7 @@
 <div align="center">
   <!-- Título estilo terminal en verde -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Ingenier%C3%ADa+Inform%C3%A1tica+%40+UGR;Sistemas+de+Informaci%C3%B3n+%7C+Bases+de+Datos" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=A78BFA&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Ingenier%C3%ADa+Inform%C3%A1tica+%40+UGR;Sistemas+de+Informaci%C3%B3n" alt="Typing SVG" />
+</div>
   <br>
 
   <!-- Botones de contacto -->
